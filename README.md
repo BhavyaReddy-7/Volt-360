@@ -71,6 +71,3 @@ Expected Outcomes
 - Accurate warranty and billing management.
 - Improved tracking of service requests.
 - Better management visibility through reports and dashboards.
-
-
-Project Status: In Progress
